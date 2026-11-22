@@ -1,6 +1,13 @@
 {
-  "atualizado": "2026-11-21",
+  "atualizado": "2026-11-22",
   "itens": [
+    {
+      "data": "2026-11-22",
+      "canal": "linkedin",
+      "idioma": "pt",
+      "titulo": "No sábado, em Chicago, apresentei dois papers no encontro anual da American Society of Criminology",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7530238701558444032/"
+    },
     {
       "data": "2026-11-21",
       "canal": "linkedin",
@@ -273,13 +280,6 @@
       "idioma": "pt",
       "titulo": "Newsletter: Quem fiscaliza o dono? O que a OCDE mostra sobre as estatais",
       "url": "https://pt.linkedin.com/pulse/quem-fiscaliza-o-dono-que-ocde-mostra-sobre-estatais-eduardo-alencar-g289f"
-    },
-    {
-      "data": "2026-10-27",
-      "canal": "linkedin",
-      "idioma": "en",
-      "titulo": "More than 20 years in Brazil's federal public service (video)",
-      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7520847001157054465/"
     }
   ]
 }
