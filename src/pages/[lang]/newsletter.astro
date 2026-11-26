@@ -1,6 +1,53 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro'; import DirectSectionPage from '../../components/DirectSectionPage.astro'; import { isLocale, locales } from '../../data/site';
-export function getStaticPaths(){return locales.map((lang)=>({params:{lang}}));} const lang=isLocale(Astro.params.lang)?Astro.params.lang:'en';
-const meta={en:['Newsletter','Weekly bilingual newsletter on public integrity, AI and state capacity.'],pt:['Newsletter','Newsletter semanal bilíngue sobre integridade pública, IA e capacidade estatal.'],es:['Newsletter','Newsletter semanal bilingüe sobre integridad pública, IA y capacidad estatal.'],it:['Newsletter','Newsletter settimanale bilingue su integrità pubblica, IA e capacità statale.']}[lang];
+import Base from '../../layouts/Base.astro';
+import { misc } from '../../data/content';
+import { withBase } from '../../data/paths';
+import InterestBlock from '../../components/InterestBlock.astro';
+import { newsletter as copy } from '../../data/content';
+import { fullLocales, substackUrl, substackHome, linkedinNewsletter, ui, type FullLocale } from '../../data/site';
+import { fmtDate } from '../../data/text';
+import feed from '../../data/feed.json';
+export function getStaticPaths() { return fullLocales.map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as FullLocale;
+const c = copy[lang];
+const feedLang = lang === 'pt' ? 'pt' : 'en';
+const editions = feed.itens.filter((item) => item.canal === 'newsletter' && item.idioma === feedLang && item.url).slice(0, 8);
 ---
-<BaseLayout lang={lang} title={`${meta[0]} | Eduardo Alencar`} description={meta[1]} contentPath="newsletter/"><DirectSectionPage lang={lang} id="writing" /></BaseLayout>
+<Base title={c.title} description={c.description} lang={lang} room="newsletter/" showSubscribe={false}>
+  <div class="wrap">
+    <header class="hero with-photo">
+      <div>
+      <p class="eyebrow">{c.eyebrow}</p>
+      <h1 class="page-title">{c.heading}</h1>
+      <p class="lede">{c.lede}</p>
+      <div class="actions"><a class="btn" href={substackUrl} data-goatcounter-click="assinar-newsletter">{ui[lang].subscribe}</a></div>
+      <p class="muted small">{c.free}</p>
+      </div>
+      <figure class="photo-fig"><img src={withBase('images/newsletter-autografo.webp')} alt={misc[lang].photoSigning} width="960" height="1200" loading="lazy" /><figcaption>{misc[lang].photoSigning}</figcaption></figure>
+    </header>
+    <section class="two-col">
+      <div>
+        <h2>{c.getTitle}</h2>
+        <ul class="checks">{c.get.map((g) => <li>{g}</li>)}</ul>
+      </div>
+      <div>
+        <h2>{c.themesTitle}</h2>
+        <ul class="tags">{c.themes.map((t) => <li>{t}</li>)}</ul>
+      </div>
+    </section>
+    {editions.length > 0 && (
+      <section>
+        <h2>{c.recentTitle}</h2>
+        <ol class="editions">
+          {editions.map((e) => <li><time datetime={e.data}>{fmtDate(e.data, lang)}</time><a href={e.url}>{e.titulo.replace(/^Newsletter:\s*/, '')}</a></li>)}
+        </ol>
+        <p class="small"><a href={substackHome}>{c.readAll}</a></p>
+      </section>
+    )}
+    <InterestBlock lang={lang} />
+    <section class="subscribe-inline">
+      <p>{c.linkedin}</p>
+      <a class="btn ghost small" href={linkedinNewsletter}>{c.linkedinCta}</a>
+    </section>
+  </div>
+</Base>

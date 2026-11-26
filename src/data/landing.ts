@@ -1,7 +1,7 @@
 import type { Locale } from './site';
 
 // Home enxuta (27/10/2026): título definido por Eduardo; números com contexto
-// conferido no catálogo (13.042 pares RIC-resposta 2019-2024; 30.304 compras no
+// conferido no catálogo (21.023 requerimentos de informação 2019-2025; 30.304 compras no
 // Radar Aberto; 13 planos de governo do TSE). Fonte de fatos: CV detailed6 e catalog-public.json.
 
 export interface Tile { figure: string; title: string; text: string; cta: string; href: string; external?: boolean; svg: 'oversight' | 'procurement' | 'plans'; }
@@ -35,7 +35,7 @@ export const landing: Record<Locale, Landing> = {
     tilesEyebrow: 'O que eu faço', tilesTitle: 'Três exemplos do trabalho, com os números explicados.',
     tilesText: 'Cada número abaixo é uma base real, aberta à conferência.',
     tiles: [
-      { figure: '13.042', title: 'Perguntas do Congresso, respostas do governo', text: 'Reuni 13.042 perguntas que deputados fizeram ao governo federal de 2019 a 2024, com as respostas recebidas, para medir se o governo respondeu de verdade ou só cumpriu tabela.', cta: 'Ver a pesquisa', href: 'research/', svg: 'oversight' },
+      { figure: '21.023', title: 'Perguntas do Congresso, respostas do governo', text: 'Analisei 21.023 requerimentos de informação que deputados fizeram ao governo federal de 2019 a 2025, para medir quanto tempo o Executivo leva para responder e como avaliar a qualidade das respostas.', cta: 'Ver a pesquisa', href: 'research/', svg: 'oversight' },
       { figure: '30.304', title: 'Compras públicas com sinal de risco', text: 'Um painel público examina 30.304 compras do governo federal e aponta sinais de risco de fraude para revisão humana. Sinal não é acusação: é prioridade de auditoria.', cta: 'Abrir o Radar Aberto', href: radar, external: true, svg: 'procurement' },
       { figure: '13', title: 'Promessas que dá para cobrar', text: 'Avaliei os 13 planos de governo registrados no TSE pelos candidatos à Presidência em 2026 para saber quais promessas podem ser acompanhadas e cobradas.', cta: 'Ver o índice', href: planos, external: true, svg: 'plans' }
     ],
@@ -58,7 +58,7 @@ export const landing: Record<Locale, Landing> = {
     tilesEyebrow: 'What I do', tilesTitle: 'Three examples of the work, with the numbers explained.',
     tilesText: 'Each number below is a real dataset, open to checking.',
     tiles: [
-      { figure: '13,042', title: 'Questions from Congress, answers from government', text: 'I assembled 13,042 questions that Brazilian deputies sent to the federal government from 2019 to 2024, with the answers received, to measure whether government really answered or just went through the motions.', cta: 'See the research', href: 'research/', svg: 'oversight' },
+      { figure: '21,023', title: 'Questions from Congress, answers from government', text: 'I analysed 21,023 information requests that deputies sent the federal government from 2019 to 2025, to measure how long the Executive takes to answer and how to assess the quality of the replies.', cta: 'See the research', href: 'research/', svg: 'oversight' },
       { figure: '30,304', title: 'Public purchases with a risk signal', text: 'A public dashboard screens 30,304 federal government purchases and flags fraud-risk signals for human review. A signal is not an accusation: it is an audit priority.', cta: 'Open Radar Aberto', href: radar, external: true, svg: 'procurement' },
       { figure: '13', title: 'Promises that can be held to account', text: 'I assessed the 13 government plans that Brazil’s 2026 presidential candidates filed with the electoral court, to see which promises can be tracked and enforced.', cta: 'See the index', href: planos, external: true, svg: 'plans' }
     ],
@@ -81,7 +81,7 @@ export const landing: Record<Locale, Landing> = {
     tilesEyebrow: 'Qué hago', tilesTitle: 'Tres ejemplos del trabajo, con los números explicados.',
     tilesText: 'Cada número es una base real, abierta a verificación.',
     tiles: [
-      { figure: '13.042', title: 'Preguntas del Congreso, respuestas del gobierno', text: 'Reuní 13.042 preguntas que diputados brasileños enviaron al gobierno federal entre 2019 y 2024, con las respuestas recibidas, para medir si el gobierno respondió de verdad o solo cumplió el trámite.', cta: 'Ver la investigación', href: 'research/', svg: 'oversight' },
+      { figure: '21.023', title: 'Preguntas del Congreso, respuestas del gobierno', text: 'Analicé 21.023 solicitudes de información que diputados dirigieron al gobierno federal de 2019 a 2025, para medir cuánto tarda el Ejecutivo en responder y cómo evaluar la calidad de las respuestas.', cta: 'Ver la investigación', href: 'research/', svg: 'oversight' },
       { figure: '30.304', title: 'Compras públicas con señal de riesgo', text: 'Un panel público examina 30.304 compras del gobierno federal y señala riesgos de fraude para revisión humana. Una señal no es una acusación: es una prioridad de auditoría.', cta: 'Abrir Radar Aberto', href: radar, external: true, svg: 'procurement' },
       { figure: '13', title: 'Promesas que se pueden exigir', text: 'Evalué los 13 planes de gobierno que los candidatos a la Presidencia de Brasil registraron en 2026 ante el tribunal electoral, para saber qué promesas se pueden seguir y exigir.', cta: 'Ver el índice', href: planos, external: true, svg: 'plans' }
     ],
@@ -104,7 +104,7 @@ export const landing: Record<Locale, Landing> = {
     tilesEyebrow: 'Cosa faccio', tilesTitle: 'Tre esempi del lavoro, con i numeri spiegati.',
     tilesText: 'Ogni numero è una base dati reale, verificabile.',
     tiles: [
-      { figure: '13.042', title: 'Domande del Congresso, risposte del governo', text: 'Ho raccolto 13.042 domande che i deputati brasiliani hanno rivolto al governo federale dal 2019 al 2024, con le risposte ricevute, per misurare se il governo ha risposto davvero o solo per forma.', cta: 'Vedi la ricerca', href: 'research/', svg: 'oversight' },
+      { figure: '21.023', title: 'Domande del Congresso, risposte del governo', text: 'Ho analizzato 21.023 richieste di informazione che i deputati hanno rivolto al governo federale dal 2019 al 2025, per misurare quanto tempo impiega l’Esecutivo a rispondere e come valutare la qualità delle risposte.', cta: 'Vedi la ricerca', href: 'research/', svg: 'oversight' },
       { figure: '30.304', title: 'Appalti pubblici con segnali di rischio', text: 'Un pannello pubblico esamina 30.304 acquisti del governo federale e segnala rischi di frode per la revisione umana. Un segnale non è un’accusa: è una priorità di audit.', cta: 'Apri Radar Aberto', href: radar, external: true, svg: 'procurement' },
       { figure: '13', title: 'Promesse che si possono esigere', text: 'Ho valutato i 13 programmi di governo depositati presso il tribunale elettorale dai candidati alla Presidenza del Brasile nel 2026, per capire quali promesse si possono seguire ed esigere.', cta: 'Vedi l’indice', href: planos, external: true, svg: 'plans' }
     ],

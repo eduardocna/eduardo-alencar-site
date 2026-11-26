@@ -1,0 +1,15 @@
+---
+/** Endereços antigos (v1). Seções que viraram parte de uma sala, nos quatro idiomas. */
+import Redirect from '../../components/Redirect.astro';
+import { localePath } from '../../data/paths';
+import { locales } from '../../data/site';
+export function getStaticPaths() {
+  const fullMoves: Record<string, string> = {
+    briefs: 'research/#briefs', 'evidence-lab': 'research/#ferramentas', publications: 'research/#publicacoes',
+    writing: 'newsletter/', teaching: 'about/#teaching', cv: 'about/#cv', contact: 'about/#contact'
+  };
+  return locales.flatMap((lang) => Object.entries(fullMoves).map(([old, to]) => ({ params: { lang, old }, props: { to: localePath(lang, to) } })));
+}
+const { to } = Astro.props as { to: string };
+---
+<Redirect to={to} lang={Astro.params.lang!} />

@@ -1,6 +1,13 @@
 {
-  "atualizado": "2026-11-22",
+  "atualizado": "2026-11-23",
   "itens": [
+    {
+      "data": "2026-11-23",
+      "canal": "youtube",
+      "idioma": "pt",
+      "titulo": "Integridade: prevenção, detecção, punição e aprendizado",
+      "url": "https://youtu.be/6Hov8xBHu7M"
+    },
     {
       "data": "2026-11-22",
       "canal": "linkedin",
@@ -273,13 +280,6 @@
       "idioma": "en",
       "titulo": "Newsletter: Who Oversees the Owner? What the OECD Shows About State-Owned Enterprises",
       "url": "https://www.linkedin.com/pulse/who-oversees-owner-what-oecd-shows-state-owned-eduardo-alencar-ltkhf"
-    },
-    {
-      "data": "2026-10-27",
-      "canal": "newsletter",
-      "idioma": "pt",
-      "titulo": "Newsletter: Quem fiscaliza o dono? O que a OCDE mostra sobre as estatais",
-      "url": "https://pt.linkedin.com/pulse/quem-fiscaliza-o-dono-que-ocde-mostra-sobre-estatais-eduardo-alencar-g289f"
     }
   ]
 }

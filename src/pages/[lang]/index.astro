@@ -1,9 +1,56 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import SiteNarrative from '../../components/SiteNarrative.astro';
-import { copy, isLocale, locales } from '../../data/site';
-export function getStaticPaths() { return locales.map((lang) => ({ params: { lang } })); }
-const lang = isLocale(Astro.params.lang) ? Astro.params.lang : 'en';
-const descriptions = { en: 'Public integrity, data, research, teaching and evidence-based government.', pt: 'Integridade pública, dados, pesquisa, docência e governo baseado em evidências.', es: 'Integridad pública, datos, investigación, docencia y gobierno basado en evidencia.', it: 'Integrità pubblica, dati, ricerca, didattica e governo basato sull’evidenza.' };
+import Base from '../../layouts/Base.astro';
+import { home } from '../../data/content';
+import { fullLocales, type FullLocale } from '../../data/site';
+import { localePath, withBase } from '../../data/paths';
+import { em } from '../../data/text';
+import feed from '../../data/feed.json';
+import Count from '../../components/Count.astro';
+import ImpactTiles from '../../components/ImpactTiles.astro';
+import InterestBlock from '../../components/InterestBlock.astro';
+export function getStaticPaths() { return fullLocales.map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as FullLocale;
+const c = home[lang];
+const feedLang = lang === 'pt' ? 'pt' : 'en';
+const latest = feed.itens.find((item) => item.canal === 'newsletter' && item.idioma === feedLang && item.url);
 ---
-<BaseLayout lang={lang} title={`Eduardo Alencar | ${copy[lang].nav[0]}`} description={descriptions[lang]}><SiteNarrative lang={lang} /></BaseLayout>
+<Base title={c.title} description={c.description} lang={lang} room="">
+  <div class="wrap">
+    <section class="home-hero">
+      <div>
+        <p class="eyebrow">{c.eyebrow}</p>
+        <h1>{c.headline}</h1>
+        <p class="lede" set:html={em(c.lede)} />
+      </div>
+      <img class="portrait" src={withBase('images/eduardo-alencar.jpg')} alt="Eduardo Alencar" width="300" height="300" />
+    </section>
+    <section aria-label={c.numbersLabel}>
+      <ul class="numbers">{c.numbers.map((n) => <li><Count figure={n.figure} /><span>{n.label}</span></li>)}</ul>
+    </section>
+    <section aria-labelledby="pillars-title">
+      <h2 id="pillars-title">{c.pillarsTitle}</h2>
+      <div class="pillars">
+        {c.pillars.map((p, i) => <article class="card pillar"><span class="pillar-n" aria-hidden="true">0{i + 1}</span><h3>{p.title}</h3><p>{p.text}</p></article>)}
+      </div>
+    </section>
+  </div>
+  <ImpactTiles lang={lang} />
+  <div class="wrap">
+    <section>
+      <h2>{c.doorsTitle}</h2>
+      <div class="doors">
+        {c.doors.map((d) => (
+          <a class="card" href={localePath(lang, d.path)}>
+            <p class="kicker">{d.kicker}</p><h3>{d.title}</h3><p>{d.text}</p><span class="go">{d.cta}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+    <InterestBlock lang={lang} />
+    {latest && (
+      <section class="latest" aria-label={c.latest}>
+        <span>{c.latest}</span><a href={latest.url}>{latest.titulo.replace(/^Newsletter:\s*/, '')}</a>
+      </section>
+    )}
+  </div>
+</Base>

@@ -2,7 +2,7 @@ import catalogJson from './catalog-public.json';
 import type { Locale } from './site';
 
 export type LocalizedText = Record<Locale, string>;
-export type WorkKind = 'article' | 'brief' | 'working-paper' | 'thesis' | 'presentation' | 'tool' | 'system' | 'profile' | 'teaching';
+export type WorkKind = 'article' | 'brief' | 'preprint' | 'working-paper' | 'thesis' | 'presentation' | 'tool' | 'system' | 'profile' | 'teaching';
 export type WorkStatus = 'published' | 'presented' | 'under-review' | 'not-accepted' | 'in-preparation' | 'internal' | 'updating' | 'summary-pending';
 export type WorkCategory = 'research' | 'policy' | 'tools' | 'profile';
 const l = (en: string, pt: string, es: string, it: string): LocalizedText => ({ en, pt, es, it });
@@ -33,6 +33,18 @@ const editorial: Record<string, WorkEditorial> = {
     summary: l('An essay on anti-corruption oversight organized around measurable consequences rather than activity counts.', 'Ensaio sobre fiscalização anticorrupção orientada por consequências mensuráveis, não por contagem de atividades.', 'Ensayo sobre control anticorrupción orientado por consecuencias mensurables, no por recuentos de actividad.', 'Saggio sul controllo anticorruzione orientato a conseguenze misurabili, non al conteggio delle attività.'),
     methods: l('Oversight analytics', 'Analítica de fiscalização', 'Analítica de control', 'Analisi del controllo'),
     links: [{ kind: 'download', href: '/downloads/white-collar-times-2026-evidence-based-oversight.pdf', label: l('Download article (PDF, English)', 'Baixar artigo (PDF, inglês)', 'Descargar artículo (PDF, inglés)', 'Scarica articolo (PDF, inglese)') }]
+  },
+  'formal-replies-substantive-evasion': {
+    kind: 'preprint', status: 'published', category: 'research',
+    summary: l('Examines 21,023 Requests for Information filed in Brazil’s Chamber of Deputies from 2019 to 2025, measuring processing time and proposing a framework to assess the quality of executive replies.', 'Examina 21.023 requerimentos de informação apresentados à Câmara dos Deputados entre 2019 e 2025, medindo o tempo de tramitação e propondo um quadro para avaliar a qualidade das respostas do Executivo.', 'Examina 21.023 solicitudes de información presentadas en la Cámara de Diputados de Brasil entre 2019 y 2025, mide los tiempos de tramitación y propone un marco para evaluar la calidad de las respuestas del Ejecutivo.', 'Esamina 21.023 richieste di informazione presentate alla Camera dei deputati brasiliana tra il 2019 e il 2025, misurando i tempi di elaborazione e proponendo un quadro per valutare la qualità delle risposte dell’esecutivo.'),
+    methods: l('Administrative-record analysis and exploratory text analysis', 'Análise de registros administrativos e análise textual exploratória', 'Análisis de registros administrativos y análisis textual exploratorio', 'Analisi di registri amministrativi e analisi testuale esplorativa'),
+    links: [{ kind: 'doi', href: 'https://doi.org/10.5281/zenodo.24182827', label: l('Open preprint (DOI)', 'Abrir preprint (DOI)', 'Abrir preprint (DOI)', 'Apri il preprint (DOI)') }]
+  },
+  'digital-finance-cyber-risk-oversight': {
+    kind: 'preprint', status: 'published', category: 'research',
+    summary: l('A qualitative case study of executive replies to Requests for Information in Brazil’s Chamber of Deputies concerning cyber incidents and digital financial infrastructure.', 'Estudo de caso qualitativo sobre respostas do Executivo a requerimentos de informação da Câmara dos Deputados relativos a incidentes cibernéticos e infraestrutura financeira digital.', 'Estudio de caso cualitativo sobre respuestas del Ejecutivo a solicitudes de información de la Cámara de Diputados de Brasil relativas a incidentes cibernéticos e infraestructura financiera digital.', 'Studio di caso qualitativo sulle risposte dell’esecutivo alle richieste di informazione della Camera dei deputati brasiliana relative a incidenti informatici e infrastrutture finanziarie digitali.'),
+    methods: l('Qualitative case study and exploratory response coding', 'Estudo de caso qualitativo e codificação exploratória de respostas', 'Estudio de caso cualitativo y codificación exploratoria de respuestas', 'Studio di caso qualitativo e codifica esplorativa delle risposte'),
+    links: [{ kind: 'doi', href: 'https://doi.org/10.5281/zenodo.24182864', label: l('Open preprint (DOI)', 'Abrir preprint (DOI)', 'Abrir preprint (DOI)', 'Apri il preprint (DOI)') }]
   },
   'evasion-as-a-signal': {
     kind: 'working-paper', status: 'in-preparation', category: 'research',
@@ -206,7 +218,7 @@ const editorial: Record<string, WorkEditorial> = {
 };
 
 export const kindLabels: Record<WorkKind, LocalizedText> = {
-  article: l('Article', 'Artigo', 'Artículo', 'Articolo'), brief: l('Policy brief', 'Policy brief', 'Policy brief', 'Policy brief'),
+  article: l('Article', 'Artigo', 'Artículo', 'Articolo'), brief: l('Policy brief', 'Policy brief', 'Policy brief', 'Policy brief'), preprint: l('Preprint', 'Preprint', 'Preprint', 'Preprint'),
   'working-paper': l('Working paper', 'Working paper', 'Working paper', 'Working paper'), thesis: l('Thesis or dissertation', 'Tese ou dissertação', 'Tesis', 'Tesi'),
   presentation: l('Conference presentation', 'Apresentação em congresso', 'Presentación en congreso', 'Presentazione a congresso'), tool: l('Tool and data', 'Ferramenta e dados', 'Herramienta y datos', 'Strumento e dati'),
   system: l('Applied system', 'Sistema aplicado', 'Sistema aplicado', 'Sistema applicato'), profile: l('Professional profile', 'Perfil profissional', 'Perfil profesional', 'Profilo professionale'),

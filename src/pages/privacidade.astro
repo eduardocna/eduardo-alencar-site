@@ -1,8 +1,10 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
+import Base from '../layouts/Base.astro';
+import { withBase } from '../data/paths';
 ---
-<BaseLayout title="Política de privacidade | Eduardo Publisher" description="Política de privacidade do aplicativo de uso pessoal Eduardo Publisher." lang="pt">
-<section class="section">
+<Base title="Política de privacidade | Eduardo Publisher" description="Política de privacidade do aplicativo de uso pessoal Eduardo Publisher." lang="pt" room="privacidade/" canonicalPath={withBase("privacidade/")} alternates={{ pt: withBase("privacidade/") }} showSubscribe={false}>
+<div class="wrap prose">
+<section class="hero">
 <p class="eyebrow">Eduardo Publisher</p>
 <h1 class="page-title">Política de privacidade</h1>
 <p class="lede">Eduardo Publisher é uma ferramenta de uso pessoal de Eduardo Alencar. Ela publica conteúdo apenas nas contas do próprio Eduardo no LinkedIn e no YouTube, sempre por iniciativa dele.</p>
@@ -27,4 +29,5 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <p><small>26/10/2026</small></p>
 </section>
-</BaseLayout>
+</div>
+</Base>

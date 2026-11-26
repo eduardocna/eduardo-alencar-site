@@ -1,6 +1,67 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro'; import DirectSectionPage from '../../components/DirectSectionPage.astro'; import { isLocale, locales } from '../../data/site';
-export function getStaticPaths(){return locales.map((lang)=>({params:{lang}}));} const lang=isLocale(Astro.params.lang)?Astro.params.lang:'en';
-const meta={en:['Book','Governança em Tempo Real, forthcoming from Editora JusPodivm.'],pt:['Livro','Governança em Tempo Real, pela Editora JusPodivm.'],es:['Libro','Governança em Tempo Real, próximamente por Editora JusPodivm.'],it:['Libro','Governança em Tempo Real, di prossima pubblicazione per Editora JusPodivm.']}[lang];
+import Base from '../../layouts/Base.astro';
+import { book as copy, chapters, misc, pressUrl } from '../../data/content';
+import { episodes } from '../../data/videos';
+import { fullLocales, bookUrl, type FullLocale } from '../../data/site';
+import { localePath, withBase, absolute } from '../../data/paths';
+export function getStaticPaths() { return fullLocales.map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as FullLocale;
+const c = copy[lang];
+const episodeFor = (n: number) => episodes.find((e) => e.chapter === n);
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': 'Book', name: 'Governança em Tempo Real: como o Brasil pode parar de fingir que governa',
+  author: { '@id': absolute(withBase('#person')) }, publisher: { '@type': 'Organization', name: 'Editora JusPodivm' },
+  isbn: '9788544279151', inLanguage: 'pt-BR', datePublished: '2026', url: bookUrl,
+  image: absolute(withBase('images/governanca-em-tempo-real-capa.png')),
+  hasPart: chapters.map((ch) => ({ '@type': 'Chapter', position: ch.n, name: ch.title.pt }))
+}];
 ---
-<BaseLayout lang={lang} title={`${meta[0]} | Eduardo Alencar`} description={meta[1]} contentPath="book/"><DirectSectionPage lang={lang} id="book" /></BaseLayout>
+<Base title={c.title} description={c.description} lang={lang} room="book/" image="images/governanca-em-tempo-real-capa.png" jsonLd={jsonLd}>
+  <div class="wrap">
+    <header class="hero book-head">
+      <div>
+        <p class="eyebrow">{c.eyebrow}</p>
+        <h1 class="page-title">{c.heading}</h1>
+        <p class="subtitle">{c.subtitle}</p>
+        <p class="lede">{c.lede}</p>
+        <p class="meta">{c.meta}</p>
+        <div class="actions"><a class="btn" href={bookUrl} data-goatcounter-click="livro-editora">{c.cta}</a></div>
+      </div>
+      <img class="cover" src={withBase('images/governanca-em-tempo-real-capa.png')} alt={misc[lang].coverAlt} width="408" height="596" />
+    </header>
+    <section><p class="lede">{c.body}</p></section>
+    <section>
+      <h2>{c.chaptersTitle}</h2>
+      <p class="muted">{c.chaptersLede}</p>
+      <ol class="chapters">
+        {chapters.map((ch) => {
+          const ep = episodeFor(ch.n);
+          return (
+            <li class="chapter">
+              <span class="n" aria-hidden="true">{ch.n}</span>
+              <div>
+                <h3>{misc[lang].chapter} {ch.n} · {ch.title[lang]}{lang !== 'pt' && <small class="orig"> ({ch.title.pt})</small>}</h3>
+                <p class="q">{ch.q[lang]}</p>
+                <p class="gloss"><span>{c.glossLabel}:</span> {ch.gloss[lang]}</p>
+              </div>
+              <span class="ep" title={ep ? undefined : c.episodeHint}>{ep ? <a href={localePath(lang, `videos/${ep.slug}/`)}>▶ {misc[lang].episode} {ep.number}</a> : <span class="soon">{c.episodePending}</span>}</span>
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+    <section class="launch">
+      <div>
+        <h2>{c.launchTitle}</h2>
+        <p>{c.launch}</p>
+        <figure class="photo-fig"><img src={withBase('images/lancamento-livraria-leitura.webp')} alt={misc[lang].photoLaunch} width="1100" height="825" loading="lazy" /><figcaption>{misc[lang].photoLaunch}</figcaption></figure>
+        <h3>{c.pressTitle}</h3>
+        <p><a href={pressUrl}>{c.press}</a></p>
+      </div>
+      <figure>
+        <video controls preload="none" playsinline poster={withBase('videos/lancamento-governanca-em-tempo-real.jpg')} src={withBase('videos/lancamento-governanca-em-tempo-real.mp4')}></video>
+        <figcaption>{c.videoCaption}</figcaption>
+      </figure>
+    </section>
+  </div>
+</Base>

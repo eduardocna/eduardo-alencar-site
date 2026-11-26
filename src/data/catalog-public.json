@@ -59,6 +59,42 @@
       "access": "resumo_publico"
     },
     {
+      "slug": "formal-replies-substantive-evasion",
+      "title": "Formal Replies, Substantive Evasion",
+      "authors": ["Eduardo Carvalho Nepomuceno Alencar"],
+      "year": 2026,
+      "type": "Preprint",
+      "languages": ["en"],
+      "summary": "Examina 21.023 requerimentos de informação apresentados à Câmara dos Deputados entre 2019 e 2025, medindo o tempo de tramitação e propondo um quadro para avaliar a qualidade das respostas do Executivo.",
+      "themes": ["fiscalização parlamentar", "responsabilização", "medição"],
+      "methods": ["análise de registros administrativos", "análise textual exploratória"],
+      "status": "publicado",
+      "canonical_source": "Zenodo record 24182827",
+      "public_file": null,
+      "public_url": "https://doi.org/10.5281/zenodo.24182827",
+      "rights": "Preprint de acesso aberto no Zenodo, licença CC BY 4.0.",
+      "last_checked": "2026-11-13",
+      "access": "publico"
+    },
+    {
+      "slug": "digital-finance-cyber-risk-oversight",
+      "title": "Digital Finance and Cyber Risk Oversight in Brazil's Congress",
+      "authors": ["Eduardo Carvalho Nepomuceno Alencar"],
+      "year": 2026,
+      "type": "Preprint",
+      "languages": ["en"],
+      "summary": "Estudo de caso qualitativo sobre respostas do Executivo a requerimentos de informação da Câmara dos Deputados relativos a incidentes cibernéticos e infraestrutura financeira digital.",
+      "themes": ["fiscalização parlamentar", "cibersegurança", "infraestrutura financeira digital"],
+      "methods": ["estudo de caso qualitativo", "codificação exploratória de respostas"],
+      "status": "publicado",
+      "canonical_source": "Zenodo record 24182864",
+      "public_file": null,
+      "public_url": "https://doi.org/10.5281/zenodo.24182864",
+      "rights": "Preprint de acesso aberto no Zenodo, licença CC BY 4.0.",
+      "last_checked": "2026-11-13",
+      "access": "publico"
+    },
+    {
       "slug": "evasion-as-a-signal",
       "title": "Evasion as a Signal: Executive Responsiveness to Parliamentary Oversight Requests as a Diagnostic Tool for State Capture",
       "authors": [

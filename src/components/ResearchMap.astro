@@ -8,7 +8,7 @@ const t = (en: string, pt: string, es: string, it: string) => ({ en, pt, es, it 
 
 const ui = {
   eyebrow: t('Research agenda map', 'Mapa da agenda de pesquisa', 'Mapa de la agenda de investigación', 'Mappa dell’agenda di ricerca'),
-  title: t('Four questions, one evidence programme', 'Quatro perguntas, um programa de evidência', 'Cuatro preguntas, un programa de evidencia', 'Quattro domande, un programma di evidenza'),
+  title: t('Five questions, one evidence programme', 'Cinco perguntas, um programa de evidência', 'Cinco preguntas, un programa de evidencia', 'Cinque domande, un programma di evidenza'),
   hint: t('Select an axis to trace the work that answers it.', 'Selecione um eixo para ver os trabalhos que respondem a ele.', 'Selecciona un eje para ver los trabajos que responden a él.', 'Seleziona un asse per vedere i lavori che vi rispondono.'),
   axes: t('Research axes', 'Eixos de pesquisa', 'Ejes de investigación', 'Assi di ricerca'),
   works: t('Related work', 'Trabalhos relacionados', 'Trabajos relacionados', 'Lavori correlati'),
@@ -16,6 +16,7 @@ const ui = {
 };
 
 const axes = [
+  { id: 'governance', color: '--teal', label: t('Governance and policy evaluation', 'Governança e avaliação de políticas', 'Gobernanza y evaluación de políticas', 'Governance e valutazione delle politiche'), question: t('Does government decide, measure and correct course on evidence?', 'O governo decide, mede e corrige o rumo com evidência?', '¿El gobierno decide, mide y corrige el rumbo con evidencia?', 'Il governo decide, misura e corregge la rotta sulla base dell’evidenza?') },
   { id: 'procurement', color: '--blue', label: t('Integrity and procurement analytics', 'Analítica de integridade e compras públicas', 'Analítica de integridad y compras públicas', 'Analisi dell’integrità e degli appalti'), question: t('Which suppliers and contracts deserve audit priority?', 'Quais fornecedores e contratos merecem prioridade de auditoria?', '¿Qué proveedores y contratos merecen prioridad de auditoría?', 'Quali fornitori e contratti meritano priorità di audit?') },
   { id: 'causal', color: '--mint', label: t('Causal inference for reforms', 'Inferência causal para reformas', 'Inferencia causal para reformas', 'Inferenza causale per le riforme'), question: t('Did the reform actually change outcomes?', 'A reforma de fato alterou resultados?', '¿La reforma cambió realmente los resultados?', 'La riforma ha davvero cambiato i risultati?') },
   { id: 'trust', color: '--orange', label: t('Corruption and trust', 'Corrupção e confiança', 'Corrupción y confianza', 'Corruzione e fiducia'), question: t('How do corruption and institutional trust feed each other?', 'Como corrupção e confiança institucional se alimentam?', '¿Cómo se retroalimentan corrupción y confianza institucional?', 'Come si alimentano corruzione e fiducia istituzionale?') },
@@ -27,9 +28,11 @@ const nodes = [
   { slug: 'evasion-as-a-signal', axes: ['oversight', 'procurement'], short: t('Evasion as a signal of state capture', 'Evasão como sinal de captura do Estado', 'La evasión como señal de captura del Estado', 'L’evasione come segnale di cattura dello Stato') },
   { slug: 'white-collar-times-oversight', axes: ['oversight', 'causal'], short: t('Stop counting activity, start measuring consequences', 'Parar de contar atividade, medir consequências', 'Dejar de contar actividad, medir consecuencias', 'Smettere di contare attività, misurare conseguenze') },
   { slug: 'synthetic-control-lava-jato', axes: ['causal', 'trust'], short: t('Synthetic control: Lava Jato and governance indicators', 'Controle sintético: Lava Jato e indicadores de governança', 'Control sintético: Lava Jato e indicadores de gobernanza', 'Controllo sintetico: Lava Jato e indicatori di governance') },
-  { slug: 'anti-corruption-sdg4-asc2025', axes: ['causal'], short: t('Anti-corruption reforms and education outcomes', 'Reformas anticorrupção e resultados educacionais', 'Reformas anticorrupción y resultados educativos', 'Riforme anticorruzione e risultati educativi') },
+  { slug: 'anti-corruption-sdg4-asc2025', axes: ['causal', 'governance'], short: t('Anti-corruption reforms and education outcomes', 'Reformas anticorrupção e resultados educacionais', 'Reformas anticorrupción y resultados educativos', 'Riforme anticorruzione e risultati educativi') },
   { slug: 'masters-corruption-trust', axes: ['trust', 'causal'], short: t('Corruption, trust and Lava Jato in Brazil and Mexico', 'Corrupção, confiança e Lava Jato no Brasil e no México', 'Corrupción, confianza y Lava Jato en Brasil y México', 'Corruzione, fiducia e Lava Jato in Brasile e Messico') },
   { slug: 'lava-jato-corruption-trust-policy-brief', axes: ['trust'], short: t('Policy brief: Lava Jato, corruption and trust', 'Policy brief: Lava Jato, corrupção e confiança', 'Policy brief: Lava Jato, corrupción y confianza', 'Policy brief: Lava Jato, corruzione e fiducia') },
+  { slug: 'indice-governanca-2026', axes: ['governance'], short: t('Governance Index of the 2026 presidential proposals', 'Índice de Governança das Propostas Presidenciais 2026', 'Índice de Gobernanza de las propuestas presidenciales 2026', 'Indice di Governance delle proposte presidenziali 2026') },
+  { slug: lang === 'pt' ? 'tres-horizontes-politica-publica' : 'three-horizons-public-policy', axes: ['governance'], short: t('Three Horizons in public policy', 'Três Horizontes na política pública', 'Tres Horizontes en la política pública', 'Tre Orizzonti nella politica pubblica') }
 ].flatMap((node) => {
   const item = workBySlug(node.slug);
   if (!item) return [];

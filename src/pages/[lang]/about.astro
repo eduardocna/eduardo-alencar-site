@@ -1,43 +1,74 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import { isLocale, locales } from '../../data/site';
-import { about } from '../../data/about';
-import { localePath, withBase } from '../../data/paths';
-import CareerGantt from '../../components/CareerGantt.astro';
-import AboutInfographic from '../../components/AboutInfographic.astro';
-export function getStaticPaths(){return locales.map((lang)=>({params:{lang}}));}
-const lang=isLocale(Astro.params.lang)?Astro.params.lang:'en';
-const t=about[lang];
-// Uma imagem por seção (27/10/2026): fotos reais do lançamento de Governança em Tempo Real
-// (Livraria Leitura, 22/10/2026). Fotos geradas por IA não entram (decisão de Eduardo).
-const scenes=['sobre-formacao.webp','education','research','network'];
-// "O que pesquiso" e "Docência e redes" usam infográficos (pedido de Eduardo, 27/10/2026).
-const sceneAlt={pt:'Eduardo Alencar no lançamento de Governança em Tempo Real, na Livraria Leitura, em Brasília',en:'Eduardo Alencar at the launch of Governança em Tempo Real, Livraria Leitura, Brasília',es:'Eduardo Alencar en el lanzamiento de Governança em Tempo Real, Livraria Leitura, Brasília',it:'Eduardo Alencar alla presentazione di Governança em Tempo Real, Livraria Leitura, Brasília'}[lang];
+import Base from '../../layouts/Base.astro';
+import { about as copy, misc } from '../../data/content';
+import { fullLocales, profiles, email, substackUrl, ui, type FullLocale } from '../../data/site';
+import { withBase, cvFile } from '../../data/paths';
+export function getStaticPaths() { return fullLocales.map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as FullLocale;
+const c = copy[lang];
+const subject = encodeURIComponent(misc[lang].invitation);
 ---
-<BaseLayout lang={lang} title={`${t.nav} | Eduardo Alencar`} description={t.meta} contentPath="about/">
-<section class="section-shell page-shell about">
-  <div class="about-head">
-    <div>
-      <p class="eyebrow">{t.eyebrow}</p>
-      <h1 class="page-title">{t.title}</h1>
-      <p class="lede">{t.lede}</p>
-      <div class="ctarow"><a class="cta" href={localePath(lang,'cv/')}>{t.ctaCv}</a><a class="cta ghost" href={localePath(lang,'contact/')}>{t.ctaContact}</a></div>
-    </div>
-    <img class="about-photo" src={withBase('images/eduardo-alencar.jpg')} alt={t.photoAlt} width="420" height="420" loading="eager" />
+<Base title={c.title} description={c.description} lang={lang} room="about/" jsonLd={[{ '@context': 'https://schema.org', '@type': 'ProfilePage', mainEntity: { '@id': new URL(withBase('#person'), import.meta.env.SITE).href } }]}>
+  <div class="wrap">
+    <header class="hero about-head">
+      <div>
+        <p class="eyebrow">{c.eyebrow}</p>
+        <h1 class="page-title">{c.heading}</h1>
+        <div class="prose">{c.paragraphs.map((p) => <p>{p}</p>)}</div>
+        <p class="muted small">{c.location}</p>
+      </div>
+      <img class="portrait" src={withBase('images/eduardo-alencar.jpg')} alt="Eduardo Alencar" width="300" height="300" />
+    </header>
+
+    <section id="bio">
+      <h2>{c.bioTitle}</h2>
+      <div class="bio-box">
+        <p id="bio-text">{c.bio}</p>
+        <div class="actions" style="margin-top:0">
+          <button class="btn small" type="button" id="copy-bio" data-done={c.copied}>{c.copy}</button>
+          <a class="btn ghost small" href={withBase('images/eduardo-alencar.jpg')} download>{c.photo}</a>
+        </div>
+        <p class="muted small" style="margin:12px 0 0">{c.bioHint}</p>
+      </div>
+    </section>
+
+    <section class="photo-row">
+      <figure class="photo-fig wide"><img src={withBase('images/sobre-formacao.webp')} alt={misc[lang].photoLaunch} width="1200" height="900" loading="lazy" /><figcaption>{misc[lang].photoLaunch}</figcaption></figure>
+    </section>
+
+    <section id="teaching">
+      <h2>{c.teachingTitle}</h2>
+      <ul class="list">{c.teaching.map(([h, p]) => <li><strong>{h}</strong><span class="muted">{p}</span></li>)}</ul>
+    </section>
+
+    <section id="cv">
+      <h2>{c.cvTitle}</h2>
+      <ul class="list">{c.cvItems.map((i) => <li>{i}</li>)}</ul>
+      <div class="actions"><a class="btn ghost" href={cvFile(lang)}>{c.cvCta}</a></div>
+    </section>
+
+    <section id="contact" class="two-col">
+      <div>
+        <h2>{c.inviteTitle}</h2>
+        <p>{c.inviteText}</p>
+        <div class="actions"><a class="btn" href={`mailto:${email}?subject=${subject}`}>{c.inviteCta}</a></div>
+      </div>
+      <div>
+        <h2>{c.listTitle}</h2>
+        <p>{c.listText}</p>
+        <div class="actions"><a class="btn ghost" href={substackUrl}>{ui[lang].subscribe}</a></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>{c.contactTitle}</h2>
+      <p class="contact-links"><a href={`mailto:${email}`}>{email}</a>{profiles.map((p) => <a href={p.href} rel="me">{p.label}</a>)}</p>
+    </section>
   </div>
-  <div class="about-body">
-    {t.sections.map((s, i)=> <section class:list={['about-scene', 'reveal', { flip: i % 2 === 1 }]}><div class="about-scene-copy"><h2>{s.title}</h2>{s.paragraphs.map((p)=> <p>{p}</p>)}</div>{scenes[i].endsWith('.webp') ? <figure><img src={withBase(`images/${scenes[i]}`)} alt={sceneAlt} width="1200" height="900" loading="lazy" /></figure> : <AboutInfographic lang={lang} kind={scenes[i] as 'research' | 'network' | 'education'} />}</section>)}
-    <p class="about-langs">{t.languages}</p>
-    <p class="about-more"><a href={localePath(lang,'cv/')}>{t.ctaCv} →</a> · <a href={localePath(lang,'teaching/')}>{({pt:'Docência',en:'Teaching',es:'Docencia',it:'Didattica'})[lang]} →</a></p>
-  </div>
-  <section class="about-bios" aria-labelledby="bios">
-    <h2 id="bios">{t.bioTitle}</h2>
-    <p class="about-note">{t.bioNote}</p>
-    <div class="about-bio-grid">
-      <article><h3>{t.shortLabel}</h3><p>{t.shortBio}</p></article>
-      <article><h3>{t.longLabel}</h3><p>{t.longBio}</p></article>
-    </div>
-  </section>
-</section>
-<CareerGantt lang={lang} />
-</BaseLayout>
+  <script is:inline>
+    document.getElementById('copy-bio')?.addEventListener('click', async (e) => {
+      const btn = e.currentTarget; const text = document.getElementById('bio-text').textContent;
+      try { await navigator.clipboard.writeText(text); btn.textContent = btn.dataset.done; } catch { const r = document.createRange(); r.selectNodeContents(document.getElementById('bio-text')); getSelection().removeAllRanges(); getSelection().addRange(r); }
+    });
+  </script>
+</Base>
