@@ -1,6 +1,55 @@
 {
-  "atualizado": "2026-11-23",
+  "atualizado": "2026-11-28",
   "itens": [
+    {
+      "data": "2026-11-28",
+      "canal": "newsletter",
+      "idioma": "en",
+      "titulo": "Start With the Public Problem, Not the Research Question: What I Took Home From Chicago",
+      "url": "https://eduardocnalencar.substack.com/p/start-with-the-public-problem-not"
+    },
+    {
+      "data": "2026-11-28",
+      "canal": "newsletter",
+      "idioma": "pt",
+      "titulo": "Comece pelo problema público, não pela pergunta de pesquisa: o que trouxe de Chicago",
+      "url": "https://eduardocnalencar.substack.com/p/comece-pelo-problema-publico-nao"
+    },
+    {
+      "data": "2026-11-27",
+      "canal": "youtube",
+      "idioma": "pt",
+      "titulo": "Se tudo é prioritário, nada é prioritário",
+      "url": "https://youtu.be/8jKWVJ5i32E"
+    },
+    {
+      "data": "2026-11-26",
+      "canal": "linkedin",
+      "idioma": "en",
+      "titulo": "Deepfakes: rules advanced, verification has not",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7531718427393290242/"
+    },
+    {
+      "data": "2026-11-26",
+      "canal": "linkedin",
+      "idioma": "pt",
+      "titulo": "Deepfakes: a regra avançou, a verificação não",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7531688229327040513/"
+    },
+    {
+      "data": "2026-11-26",
+      "canal": "newsletter",
+      "idioma": "en",
+      "titulo": "Deepfakes: the manager's checklist and the verification pack for the brief",
+      "url": "https://eduardocnalencar.substack.com/p/deepfakes-the-managers-checklist"
+    },
+    {
+      "data": "2026-11-26",
+      "canal": "newsletter",
+      "idioma": "pt",
+      "titulo": "Deepfakes: o checklist do gestor e o pacote de conferência do brief",
+      "url": "https://eduardocnalencar.substack.com/p/deepfakes-o-checklist-do-gestor-e"
+    },
     {
       "data": "2026-11-23",
       "canal": "youtube",
@@ -231,55 +280,6 @@
       "idioma": "en",
       "titulo": "Policy brief: Three Horizons in Public Policy",
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7521299850437632000/"
-    },
-    {
-      "data": "2026-10-28",
-      "canal": "linkedin",
-      "idioma": "en",
-      "titulo": "Brazil's Public Servant Day: doing what is right because it is right",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7521284717812396032/"
-    },
-    {
-      "data": "2026-10-28",
-      "canal": "linkedin",
-      "idioma": "pt",
-      "titulo": "Policy brief: Três Horizontes na política pública",
-      "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7521234161827880960"
-    },
-    {
-      "data": "2026-10-28",
-      "canal": "youtube",
-      "idioma": "pt",
-      "titulo": "Da governança por intuição à governança por evidências (Short)",
-      "url": "https://youtu.be/gmP6vMvFuM4"
-    },
-    {
-      "data": "2026-10-28",
-      "canal": "linkedin",
-      "idioma": "pt",
-      "titulo": "Dia do Servidor Público: fazer o que é certo porque é certo",
-      "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7521211980691431424"
-    },
-    {
-      "data": "2026-10-28",
-      "canal": "linkedin",
-      "idioma": "en",
-      "titulo": "The AI Economy: data scarcity is a circulation problem",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7521209460581769216/"
-    },
-    {
-      "data": "2026-10-28",
-      "canal": "linkedin",
-      "idioma": "pt",
-      "titulo": "The AI Economy: o problema dos dados é de circulação, não de escassez",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7521179291863113728/"
-    },
-    {
-      "data": "2026-10-27",
-      "canal": "newsletter",
-      "idioma": "en",
-      "titulo": "Newsletter: Who Oversees the Owner? What the OECD Shows About State-Owned Enterprises",
-      "url": "https://www.linkedin.com/pulse/who-oversees-owner-what-oecd-shows-state-owned-eduardo-alencar-ltkhf"
     }
   ]
 }
