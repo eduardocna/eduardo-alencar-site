@@ -69,11 +69,40 @@
       "themes": ["fiscalização parlamentar", "responsabilização", "medição"],
       "methods": ["análise de registros administrativos", "análise textual exploratória"],
       "status": "publicado",
-      "canonical_source": "Zenodo record 24182827",
+      "canonical_source": "Zenodo record 24671189 (v2.1); tradução em português: record 24671191",
       "public_file": null,
-      "public_url": "https://doi.org/10.5281/zenodo.24182827",
+      "public_url": "https://doi.org/10.5281/zenodo.24671189",
       "rights": "Preprint de acesso aberto no Zenodo, licença CC BY 4.0.",
-      "last_checked": "2026-11-13",
+      "last_checked": "2026-11-30",
+      "access": "publico"
+    },
+    {
+      "slug": "respostas-formais-evasao-substantiva",
+      "title": "Respostas formais, evasão substantiva",
+      "authors": [
+        "Eduardo Carvalho Nepomuceno Alencar"
+      ],
+      "year": 2026,
+      "type": "Preprint",
+      "languages": [
+        "pt"
+      ],
+      "summary": "Examina 21.023 requerimentos de informação apresentados à Câmara dos Deputados entre 2019 e 2025, medindo o tempo de tramitação e propondo um quadro para avaliar a qualidade das respostas do Executivo.",
+      "themes": [
+        "fiscalização parlamentar",
+        "responsabilização",
+        "medição"
+      ],
+      "methods": [
+        "análise de registros administrativos",
+        "análise textual exploratória"
+      ],
+      "status": "publicado",
+      "canonical_source": "Zenodo record 24671191",
+      "public_file": null,
+      "public_url": "https://doi.org/10.5281/zenodo.24671191",
+      "rights": "Tradução em português do preprint, acesso aberto no Zenodo, licença CC BY 4.0.",
+      "last_checked": "2026-11-30",
       "access": "publico"
     },
     {
