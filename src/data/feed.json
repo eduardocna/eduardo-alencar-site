@@ -1,6 +1,13 @@
 {
-  "atualizado": "2026-11-28",
+  "atualizado": "2026-11-29",
   "itens": [
+    {
+      "data": "2026-11-29",
+      "canal": "youtube",
+      "idioma": "pt",
+      "titulo": "Falta servidor ou falta o perfil certo?",
+      "url": "https://youtu.be/bK8tJ1wIWCA"
+    },
     {
       "data": "2026-11-28",
       "canal": "newsletter",
@@ -273,13 +280,6 @@
       "idioma": "pt",
       "titulo": "O Brasil na matriz de maturidade em IA do BCG",
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7521549186656493569/"
-    },
-    {
-      "data": "2026-10-28",
-      "canal": "linkedin",
-      "idioma": "en",
-      "titulo": "Policy brief: Three Horizons in Public Policy",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7521299850437632000/"
     }
   ]
 }
