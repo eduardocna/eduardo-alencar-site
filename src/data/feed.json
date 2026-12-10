@@ -1,6 +1,34 @@
 {
-  "atualizado": "2026-12-07",
+  "atualizado": "2026-12-10",
   "itens": [
+    {
+      "data": "2026-12-10",
+      "canal": "linkedin",
+      "idioma": "pt",
+      "titulo": "Pessoas expostas politicamente: proteger sem blindar",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536801181977690112/"
+    },
+    {
+      "data": "2026-12-10",
+      "canal": "substack",
+      "idioma": "pt",
+      "titulo": "Pessoas expostas politicamente: proteger sem blindar",
+      "url": "https://eduardocnalencar.substack.com/p/pessoas-expostas-politicamente-proteger"
+    },
+    {
+      "data": "2026-12-09",
+      "canal": "youtube",
+      "idioma": "pt",
+      "titulo": "Calculadora: o instrumento não importa, o resultado importa",
+      "url": "https://youtu.be/8HspFbIa1NA"
+    },
+    {
+      "data": "2026-12-08",
+      "canal": "youtube",
+      "idioma": "en",
+      "titulo": "Short of staff? First look at how your workforce is managed",
+      "url": "https://youtu.be/VK5HU4wq2zc"
+    },
     {
       "data": "2026-12-07",
       "canal": "instagram",
@@ -252,34 +280,6 @@
       "idioma": "pt",
       "titulo": "Medir corrupção sem exagerar: quando a resposta certa depende de quem é dono do sistema",
       "url": "https://www.linkedin.com/pulse/medir-corrup%C3%A7%C3%A3o-sem-exagerar-quando-resposta-certa-depende-alencar-mm0if/"
-    },
-    {
-      "data": "2026-11-12",
-      "canal": "linkedin",
-      "idioma": "en",
-      "titulo": "WEF framework for agentic AI government readiness",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7526783420346097664/"
-    },
-    {
-      "data": "2026-11-12",
-      "canal": "linkedin",
-      "idioma": "pt",
-      "titulo": "WEF: framework de prontidão institucional para IA agêntica",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7526753220229099520/"
-    },
-    {
-      "data": "2026-11-11",
-      "canal": "linkedin",
-      "idioma": "pt",
-      "titulo": "Energia limpa virou o gargalo da IA",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7526320364591734784/"
-    },
-    {
-      "data": "2026-11-11",
-      "canal": "linkedin",
-      "idioma": "en",
-      "titulo": "Clean energy is now AI's bottleneck",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7526307783076589569/"
     }
   ]
 }
