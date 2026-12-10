@@ -3,6 +3,20 @@
   "itens": [
     {
       "data": "2026-12-10",
+      "canal": "substack",
+      "idioma": "pt",
+      "titulo": "Menos de doze meses não é quarentena",
+      "url": "https://eduardocnalencar.substack.com/p/menos-de-doze-meses-nao-e-quarentena"
+    },
+    {
+      "data": "2026-12-10",
+      "canal": "linkedin",
+      "idioma": "pt",
+      "titulo": "Menos de doze meses não é quarentena",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536815689991462912/"
+    },
+    {
+      "data": "2026-12-10",
       "canal": "linkedin",
       "idioma": "en",
       "titulo": "Politically exposed persons: protect without shielding",
@@ -266,20 +280,6 @@
       "idioma": "en",
       "titulo": "Integrity: prevention",
       "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528819534481461249/"
-    },
-    {
-      "data": "2026-11-18",
-      "canal": "linkedin",
-      "idioma": "pt",
-      "titulo": "Integridade: prevenção, detecção, punição e aprendizado",
-      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528827864906035200/"
-    },
-    {
-      "data": "2026-11-17",
-      "canal": "newsletter",
-      "idioma": "en",
-      "titulo": "Measuring Corruption Without Overclaiming: When the Right Answer Depends on Who Owns the System",
-      "url": "https://www.linkedin.com/pulse/measuring-corruption-without-overclaiming-when-right-answer-alencar-pyzgf/"
     }
   ]
 }
