@@ -4,6 +4,13 @@
     {
       "data": "2026-12-10",
       "canal": "linkedin",
+      "idioma": "en",
+      "titulo": "Politically exposed persons: protect without shielding",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536806957949620224/"
+    },
+    {
+      "data": "2026-12-10",
+      "canal": "linkedin",
       "idioma": "pt",
       "titulo": "Pessoas expostas politicamente: proteger sem blindar",
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7536801181977690112/"
@@ -273,13 +280,6 @@
       "idioma": "en",
       "titulo": "Measuring Corruption Without Overclaiming: When the Right Answer Depends on Who Owns the System",
       "url": "https://www.linkedin.com/pulse/measuring-corruption-without-overclaiming-when-right-answer-alencar-pyzgf/"
-    },
-    {
-      "data": "2026-11-17",
-      "canal": "newsletter",
-      "idioma": "pt",
-      "titulo": "Medir corrupção sem exagerar: quando a resposta certa depende de quem é dono do sistema",
-      "url": "https://www.linkedin.com/pulse/medir-corrup%C3%A7%C3%A3o-sem-exagerar-quando-resposta-certa-depende-alencar-mm0if/"
     }
   ]
 }
