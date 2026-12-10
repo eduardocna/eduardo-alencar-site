@@ -3,6 +3,13 @@
   "itens": [
     {
       "data": "2026-12-10",
+      "canal": "linkedin",
+      "idioma": "en",
+      "titulo": "Less than twelve months is not a cooling-off period",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536846221844307968/"
+    },
+    {
+      "data": "2026-12-10",
       "canal": "substack",
       "idioma": "pt",
       "titulo": "Menos de doze meses não é quarentena",
@@ -273,13 +280,6 @@
       "idioma": "pt",
       "titulo": "\"Barriga de aluguel\" nas atas de registro de preço",
       "url": "https://youtu.be/zzNFAMK-j3k"
-    },
-    {
-      "data": "2026-11-18",
-      "canal": "linkedin",
-      "idioma": "en",
-      "titulo": "Integrity: prevention",
-      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528819534481461249/"
     }
   ]
 }
