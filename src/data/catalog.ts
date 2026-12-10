@@ -220,6 +220,15 @@ const editorial: Record<string, WorkEditorial> = {
       { kind: 'download', href: '/downloads/deepfakes-rules-advanced-verification-not-2026.pdf', label: l('Download policy brief (PDF, English)', 'Baixar policy brief (PDF, inglês)', 'Descargar policy brief (PDF, inglés)', 'Scarica policy brief (PDF, inglese)') },
       { kind: 'doi', href: 'https://doi.org/10.5281/zenodo.24434267', label: l('Open DOI', 'Abrir DOI', 'Abrir DOI', 'Apri DOI') }
     ]
+  },
+  'pep-proteger-sem-blindar': {
+    kind: 'brief', status: 'published', category: 'policy',
+    summary: l('Compares the bill passed by Brazil’s Chamber of Deputies in 2023, the substitute text presented to the Senate on 9 December 2026 and Floor Amendment 2 on banking refusals to politically exposed persons, scoring them on ten weighted criteria, with four recommendations.', 'Compara o texto aprovado pela Câmara em 2023, o substitutivo apresentado ao Senado em 9 de dezembro de 2026 e a Emenda 2 sobre recusas bancárias a pessoas expostas politicamente, com avaliação em 10 critérios e quatro recomendações.', 'Compara el texto aprobado por la Cámara de Diputados de Brasil en 2023, el sustitutivo presentado al Senado el 9 de diciembre de 2026 y la Enmienda 2 sobre rechazos bancarios a personas expuestas políticamente, con evaluación en diez criterios y cuatro recomendaciones.', 'Confronta il testo approvato dalla Camera dei deputati del Brasile nel 2023, il testo sostitutivo presentato al Senato il 9 dicembre 2026 e l’Emendamento 2 sui rifiuti bancari alle persone politicamente esposte, con valutazione su dieci criteri e quattro raccomandazioni.'),
+    methods: l('Documentary analysis and weighted-criteria assessment', 'Análise documental e avaliação por critérios ponderados', 'Análisis documental y evaluación por criterios ponderados', 'Analisi documentale e valutazione per criteri ponderati'),
+    links: [
+      { kind: 'download', href: '/downloads/pep-proteger-sem-blindar-2026.pdf', label: l('Download policy brief (PDF, Portuguese)', 'Baixar policy brief (PDF)', 'Descargar policy brief (PDF, portugués)', 'Scarica policy brief (PDF, portoghese)') },
+      { kind: 'doi', href: 'https://doi.org/10.5281/zenodo.25055396', label: l('Open DOI', 'Abrir DOI', 'Abrir DOI', 'Apri DOI') }
+    ]
   }
 };
 

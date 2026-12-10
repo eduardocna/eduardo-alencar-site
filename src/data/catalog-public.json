@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-11-22",
+  "updated": "2026-12-10",
   "items": [
     {
       "slug": "synthetic-control-lava-jato",
@@ -786,6 +786,35 @@
       "public_file": "04 — Policy briefs/deepfakes-rules-advanced-verification-not-2026.pdf",
       "public_url": "/downloads/deepfakes-rules-advanced-verification-not-2026.pdf",
       "rights": "Own authorship; CC BY 4.0; published on Zenodo by the author on 22/11/2026."
+    },
+    {
+      "authors": [
+        "Eduardo C. N. Alencar"
+      ],
+      "year": 2026,
+      "type": "Policy brief",
+      "status": "publicado",
+      "access": "publico",
+      "last_checked": "2026-12-10",
+      "themes": [
+        "prevenção à lavagem de dinheiro",
+        "anticorrupção",
+        "avaliação legislativa"
+      ],
+      "methods": [
+        "análise documental",
+        "avaliação por critérios ponderados"
+      ],
+      "slug": "pep-proteger-sem-blindar",
+      "title": "Pessoas expostas politicamente: proteger sem blindar",
+      "languages": [
+        "pt"
+      ],
+      "summary": "Compara o texto aprovado pela Câmara em 2023, o substitutivo apresentado ao Senado em 9 de dezembro de 2026 ao PL 2720/2023 e a Emenda 2, com avaliação em 10 critérios e quatro recomendações.",
+      "canonical_source": "Zenodo, DOI 10.5281/zenodo.25055396",
+      "public_file": "04 — Policy briefs/pep-proteger-sem-blindar-2026.pdf",
+      "public_url": "/downloads/pep-proteger-sem-blindar-2026.pdf",
+      "rights": "Autoria própria; CC BY 4.0; publicado no Zenodo pelo autor."
     }
   ]
 }
