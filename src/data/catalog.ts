@@ -229,6 +229,15 @@ const editorial: Record<string, WorkEditorial> = {
       { kind: 'download', href: '/downloads/pep-proteger-sem-blindar-2026.pdf', label: l('Download policy brief (PDF, Portuguese)', 'Baixar policy brief (PDF)', 'Descargar policy brief (PDF, portugués)', 'Scarica policy brief (PDF, portoghese)') },
       { kind: 'doi', href: 'https://doi.org/10.5281/zenodo.25055396', label: l('Open DOI', 'Abrir DOI', 'Abrir DOI', 'Apri DOI') }
     ]
+  },
+  'quarentena-agencias-reguladoras': {
+    kind: 'brief', status: 'published', category: 'policy',
+    summary: l('Examines Brazil’s Bill 2896/2022, now on the Senate floor, the cooling-off period for heading regulatory agencies and the movement of civil servants between regulator and regulated sector, scoring three texts on ten weighted criteria, with five recommendations.', 'Analisa o PL 2896/2022, em Plenário no Senado, a quarentena para dirigir agências reguladoras e a circulação de servidores entre o órgão regulador e o setor regulado, com três textos avaliados em 10 critérios e cinco recomendações.', 'Analiza el proyecto de ley 2896/2022 de Brasil, en el pleno del Senado, la cuarentena para dirigir agencias reguladoras y la circulación de funcionarios entre el regulador y el sector regulado, con tres textos evaluados en diez criterios y cinco recomendaciones.', 'Esamina il disegno di legge 2896/2022 del Brasile, in aula al Senato, il periodo di raffreddamento per dirigere le agenzie di regolazione e la circolazione dei funzionari tra regolatore e settore regolato, con tre testi valutati su dieci criteri e cinque raccomandazioni.'),
+    methods: l('Documentary analysis and weighted-criteria assessment', 'Análise documental e avaliação por critérios ponderados', 'Análisis documental y evaluación por criterios ponderados', 'Analisi documentale e valutazione per criteri ponderati'),
+    links: [
+      { kind: 'download', href: '/downloads/quarentena-agencias-reguladoras-2026.pdf', label: l('Download policy brief (PDF, Portuguese)', 'Baixar policy brief (PDF)', 'Descargar policy brief (PDF, portugués)', 'Scarica policy brief (PDF, portoghese)') },
+      { kind: 'doi', href: 'https://doi.org/10.5281/zenodo.25059273', label: l('Open DOI', 'Abrir DOI', 'Abrir DOI', 'Apri DOI') }
+    ]
   }
 };
 

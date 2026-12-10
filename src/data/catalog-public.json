@@ -815,6 +815,35 @@
       "public_file": "04 — Policy briefs/pep-proteger-sem-blindar-2026.pdf",
       "public_url": "/downloads/pep-proteger-sem-blindar-2026.pdf",
       "rights": "Autoria própria; CC BY 4.0; publicado no Zenodo pelo autor."
+    },
+    {
+      "authors": [
+        "Eduardo C. N. Alencar"
+      ],
+      "year": 2026,
+      "type": "Policy brief",
+      "status": "publicado",
+      "access": "publico",
+      "last_checked": "2026-12-10",
+      "themes": [
+        "conflito de interesses",
+        "agências reguladoras",
+        "avaliação legislativa"
+      ],
+      "methods": [
+        "análise documental",
+        "avaliação por critérios ponderados"
+      ],
+      "slug": "quarentena-agencias-reguladoras",
+      "title": "Menos de doze meses não é quarentena",
+      "languages": [
+        "pt"
+      ],
+      "summary": "Analisa o PL 2896/2022, em Plenário no Senado, a quarentena para dirigir agências reguladoras e a circulação de servidores entre o órgão regulador e o setor regulado, com avaliação em 10 critérios e cinco recomendações.",
+      "canonical_source": "Zenodo, DOI 10.5281/zenodo.25059273",
+      "public_file": "04 — Policy briefs/quarentena-agencias-reguladoras-2026.pdf",
+      "public_url": "/downloads/quarentena-agencias-reguladoras-2026.pdf",
+      "rights": "Autoria própria; CC BY 4.0; publicado no Zenodo pelo autor."
     }
   ]
 }
