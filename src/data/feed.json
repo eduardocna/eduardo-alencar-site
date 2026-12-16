@@ -1,6 +1,90 @@
 {
-  "atualizado": "2026-12-10",
+  "atualizado": "2026-12-15",
   "itens": [
+    {
+      "data": "2026-12-15",
+      "canal": "youtube",
+      "idioma": "pt",
+      "titulo": "O limite do uso da IA",
+      "url": "https://youtu.be/lYPaut5kRu4"
+    },
+    {
+      "data": "2026-12-14",
+      "canal": "linkedin",
+      "idioma": "en",
+      "titulo": "Not enough people? Really?",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538332278448418817/"
+    },
+    {
+      "data": "2026-12-14",
+      "canal": "linkedin",
+      "idioma": "pt",
+      "titulo": "Falta gente? Será?",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538302078339747840/"
+    },
+    {
+      "data": "2026-12-14",
+      "canal": "linkedin",
+      "idioma": "en",
+      "titulo": "The public servant is the one who answers",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538241620429852677/"
+    },
+    {
+      "data": "2026-12-14",
+      "canal": "linkedin",
+      "idioma": "pt",
+      "titulo": "Quem responde é o servidor",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538211378629603329/"
+    },
+    {
+      "data": "2026-12-13",
+      "canal": "youtube",
+      "idioma": "pt",
+      "titulo": "A IA não cria nada, o ser humano cria",
+      "url": "https://youtu.be/lq98B4oOmbk"
+    },
+    {
+      "data": "2026-12-12",
+      "canal": "linkedin",
+      "idioma": "en",
+      "titulo": "Three risk tiers for AI in the public sector",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7537516634270220289/"
+    },
+    {
+      "data": "2026-12-12",
+      "canal": "linkedin",
+      "idioma": "pt",
+      "titulo": "Três faixas de risco para IA no setor público",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7537486437445767168/"
+    },
+    {
+      "data": "2026-12-11",
+      "canal": "linkedin",
+      "idioma": "es",
+      "titulo": "Cinco señales de que la gobernanza está fingiendo",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537199553406464000/"
+    },
+    {
+      "data": "2026-12-11",
+      "canal": "linkedin",
+      "idioma": "en",
+      "titulo": "Five signs that governance is pretending",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537169359178391552/"
+    },
+    {
+      "data": "2026-12-11",
+      "canal": "linkedin",
+      "idioma": "it",
+      "titulo": "Cinque segnali che la governance sta fingendo",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537139150949445634/"
+    },
+    {
+      "data": "2026-12-11",
+      "canal": "linkedin",
+      "idioma": "pt",
+      "titulo": "Cinco sinais de que a governança está fingindo",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537108948307476481/"
+    },
     {
       "data": "2026-12-10",
       "canal": "linkedin",
@@ -49,6 +133,20 @@
       "idioma": "pt",
       "titulo": "Calculadora: o instrumento não importa, o resultado importa",
       "url": "https://youtu.be/8HspFbIa1NA"
+    },
+    {
+      "data": "2026-12-09",
+      "canal": "linkedin",
+      "idioma": "en",
+      "titulo": "My message to citizens: demand transparency",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536429575074041856/"
+    },
+    {
+      "data": "2026-12-09",
+      "canal": "linkedin",
+      "idioma": "pt",
+      "titulo": "Meu recado ao cidadão: exija transparência",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536399398839349248/"
     },
     {
       "data": "2026-12-08",
@@ -182,104 +280,6 @@
       "idioma": "pt",
       "titulo": "Letramento digital começa no básico",
       "url": "https://youtu.be/8s7lKX6YaOM"
-    },
-    {
-      "data": "2026-11-29",
-      "canal": "youtube",
-      "idioma": "pt",
-      "titulo": "Falta servidor ou falta o perfil certo?",
-      "url": "https://youtu.be/bK8tJ1wIWCA"
-    },
-    {
-      "data": "2026-11-28",
-      "canal": "newsletter",
-      "idioma": "en",
-      "titulo": "Start With the Public Problem, Not the Research Question: What I Took Home From Chicago",
-      "url": "https://eduardocnalencar.substack.com/p/start-with-the-public-problem-not"
-    },
-    {
-      "data": "2026-11-28",
-      "canal": "newsletter",
-      "idioma": "pt",
-      "titulo": "Comece pelo problema público, não pela pergunta de pesquisa: o que trouxe de Chicago",
-      "url": "https://eduardocnalencar.substack.com/p/comece-pelo-problema-publico-nao"
-    },
-    {
-      "data": "2026-11-27",
-      "canal": "youtube",
-      "idioma": "pt",
-      "titulo": "Se tudo é prioritário, nada é prioritário",
-      "url": "https://youtu.be/8jKWVJ5i32E"
-    },
-    {
-      "data": "2026-11-26",
-      "canal": "linkedin",
-      "idioma": "en",
-      "titulo": "Deepfakes: rules advanced, verification has not",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7531718427393290242/"
-    },
-    {
-      "data": "2026-11-26",
-      "canal": "linkedin",
-      "idioma": "pt",
-      "titulo": "Deepfakes: a regra avançou, a verificação não",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7531688229327040513/"
-    },
-    {
-      "data": "2026-11-26",
-      "canal": "newsletter",
-      "idioma": "en",
-      "titulo": "Deepfakes: the manager's checklist and the verification pack for the brief",
-      "url": "https://eduardocnalencar.substack.com/p/deepfakes-the-managers-checklist"
-    },
-    {
-      "data": "2026-11-26",
-      "canal": "newsletter",
-      "idioma": "pt",
-      "titulo": "Deepfakes: o checklist do gestor e o pacote de conferência do brief",
-      "url": "https://eduardocnalencar.substack.com/p/deepfakes-o-checklist-do-gestor-e"
-    },
-    {
-      "data": "2026-11-23",
-      "canal": "youtube",
-      "idioma": "pt",
-      "titulo": "Integridade: prevenção, detecção, punição e aprendizado",
-      "url": "https://youtu.be/6Hov8xBHu7M"
-    },
-    {
-      "data": "2026-11-22",
-      "canal": "linkedin",
-      "idioma": "pt",
-      "titulo": "No sábado, em Chicago, apresentei dois papers no encontro anual da American Society of Criminology",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7530238701558444032/"
-    },
-    {
-      "data": "2026-11-21",
-      "canal": "linkedin",
-      "idioma": "en",
-      "titulo": "Saturday in Chicago I presented two papers at the American Society of Criminology",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7530143160765804544/"
-    },
-    {
-      "data": "2026-11-21",
-      "canal": "youtube",
-      "idioma": "pt",
-      "titulo": "Não dá para auditar tudo",
-      "url": "https://youtu.be/N5ns3tC-5vg"
-    },
-    {
-      "data": "2026-11-20",
-      "canal": "youtube",
-      "idioma": "en",
-      "titulo": "Chairing a session at the American Society of Criminology (ASC 2026)",
-      "url": "https://youtu.be/PYvu0Kv5EVk"
-    },
-    {
-      "data": "2026-11-19",
-      "canal": "youtube",
-      "idioma": "pt",
-      "titulo": "\"Barriga de aluguel\" nas atas de registro de preço",
-      "url": "https://youtu.be/zzNFAMK-j3k"
     }
   ]
 }

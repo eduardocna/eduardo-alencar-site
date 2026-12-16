@@ -1,6 +1,30 @@
 {
- "total": 131,
+ "total": 135,
  "itens": [
+  {
+   "title": "From diagnosis to tool: what the CGU audit asks of AI governance",
+   "date": "2026-12-08",
+   "url": "https://www.linkedin.com/pulse/from-diagnosis-tool-what-cgu-audit-asks-ai-governance-eduardo-alencar-cewif",
+   "lang": "en"
+  },
+  {
+   "title": "Do diagnóstico à ferramenta: o que a auditoria da CGU cobra da governança de IA",
+   "date": "2026-12-08",
+   "url": "https://www.linkedin.com/pulse/do-diagn%C3%B3stico-%C3%A0-ferramenta-o-que-auditoria-da-cgu-cobra-alencar-hcm9f",
+   "lang": "pt"
+  },
+  {
+   "title": "IA para fiscalizar, com salvaguardas",
+   "date": "2026-12-01",
+   "url": "https://www.linkedin.com/pulse/ia-para-fiscalizar-com-salvaguardas-eduardo-alencar-qsgac",
+   "lang": "pt"
+  },
+  {
+   "title": "AI for oversight, with safeguards",
+   "date": "2026-12-01",
+   "url": "https://www.linkedin.com/pulse/ai-oversight-safeguards-eduardo-alencar-gyb4c",
+   "lang": "en"
+  },
   {
    "title": "Start With the Public Problem, Not the Research Question: What I Took Home From Chicago",
    "date": "2026-11-24",
