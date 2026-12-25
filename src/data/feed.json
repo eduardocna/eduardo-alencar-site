@@ -37,6 +37,20 @@
       "url": "https://youtu.be/lYPaut5kRu4"
     },
     {
+      "data": "2026-12-15",
+      "canal": "newsletter",
+      "idioma": "en",
+      "titulo": "2026 in review: what 43 editions show and what they do not",
+      "url": "https://www.linkedin.com/pulse/2026-review-what-43-editions-show-do-eduardo-alencar-7rdvf"
+    },
+    {
+      "data": "2026-12-15",
+      "canal": "newsletter",
+      "idioma": "pt",
+      "titulo": "2026 em retrospecto: o que 43 edições mostram e o que não mostram",
+      "url": "https://www.linkedin.com/pulse/2026-em-retrospecto-o-que-43-edi%C3%A7%C3%B5es-mostram-e-n%C3%A3o-eduardo-alencar-9nc1f"
+    },
+    {
       "data": "2026-12-14",
       "canal": "linkedin",
       "idioma": "en",
@@ -184,6 +198,20 @@
       "url": "https://youtu.be/VK5HU4wq2zc"
     },
     {
+      "data": "2026-12-08",
+      "canal": "newsletter",
+      "idioma": "en",
+      "titulo": "From diagnosis to tool: what the CGU audit asks of AI governance",
+      "url": "https://www.linkedin.com/pulse/from-diagnosis-tool-what-cgu-audit-asks-ai-governance-eduardo-alencar-cewif"
+    },
+    {
+      "data": "2026-12-08",
+      "canal": "newsletter",
+      "idioma": "pt",
+      "titulo": "Do diagnóstico à ferramenta: o que a auditoria da CGU cobra da governança de IA",
+      "url": "https://www.linkedin.com/pulse/do-diagn%C3%B3stico-%C3%A0-ferramenta-o-que-auditoria-da-cgu-cobra-alencar-hcm9f"
+    },
+    {
       "data": "2026-12-07",
       "canal": "instagram",
       "idioma": "pt",
@@ -252,34 +280,6 @@
       "idioma": "en",
       "titulo": "Before you trust a green dashboard, ask five questions",
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7534979920045842432/"
-    },
-    {
-      "data": "2026-12-05",
-      "canal": "linkedin",
-      "idioma": "pt",
-      "titulo": "Antes de confiar no painel verde, faça cinco perguntas",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7534949722164396032/"
-    },
-    {
-      "data": "2026-12-04",
-      "canal": "linkedin",
-      "idioma": "es",
-      "titulo": "Una respuesta a tiempo puede no responder nada",
-      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534693037831114753/"
-    },
-    {
-      "data": "2026-12-04",
-      "canal": "linkedin",
-      "idioma": "it",
-      "titulo": "Una risposta puntuale può non rispondere a nulla",
-      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534677938437455872/"
-    },
-    {
-      "data": "2026-12-04",
-      "canal": "linkedin",
-      "idioma": "en",
-      "titulo": "A reply on time may answer nothing",
-      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534662836719992832/"
     }
   ]
 }
